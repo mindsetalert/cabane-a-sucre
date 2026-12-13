@@ -17,7 +17,7 @@ export const translations = {
       garantie_title: "Garantie — SPS Vacuum Pump",
       garantie_description: "Garantie SPS Vacuum Pump selon le produit : pompe à palettes (1 an + extension), pompe à vis et canneuse (2 ans). Conditions et exclusions.",
       pieces_title: "Pièces — SPS Vacuum Pump",
-      pieces_description: "Pièces de rechange pour pompes à vide SPS : commande sur demande pour tous les modèles SPS 200 à 1000. Délais confirmés avant achat — plusieurs semaines selon la pièce.",
+      pieces_description: "Pièces de rechange pour pompes à vide SPS : commande sur demande pour tous les modèles SPS 100 à 1000. Délais confirmés avant achat — plusieurs semaines selon la pièce.",
       vfd_title: "VFD (Drive) — SPS Vacuum Pump",
       vfd_description: "Convertisseur VFD Folinn pour pompes à vide SPS : démarrage progressif monophasé, plusieurs puissances en kW selon le modèle. Inclus avec chaque pompe SPS.",
       voltage_title: "Voltage — SPS Vacuum Pump",
@@ -395,7 +395,7 @@ export const translations = {
       models_title: "Modèles couverts",
       models_intro:
         "On peut commander les pièces pour l'ensemble de la gamme SPS Vacuum Pump. Si vous avez une de ces pompes, on peut vous aider :",
-      models: ["SPS 200 — 2 HP", "SPS 300 — 3 HP", "SPS 500 — 5 HP", "SPS 750 — 7.5 HP", "SPS 1000 — 10 HP"],
+      models: ["SPS 100 — 1 HP", "SPS 200 — 2 HP", "SPS 300 — 3 HP", "SPS 500 — 5 HP", "SPS 750 — 7.5 HP", "SPS 1000 — 10 HP"],
       parts_title: "Exemples de pièces disponibles sur commande",
       parts_list: [
         "Filtres à air et filtres à huile",
@@ -458,7 +458,7 @@ export const translations = {
         {
           icon: "68",
           title: "3 HP et moins — R&O ISO 68",
-          text: "Les SPS 200 (2 HP) et SPS 300 (3 HP) prennent de l'huile R&O ISO 68.",
+          text: "Les SPS 100 (1 HP), SPS 200 (2 HP) et SPS 300 (3 HP) prennent de l'huile R&O ISO 68.",
         },
         {
           icon: "32",
@@ -482,7 +482,7 @@ export const translations = {
         "Un changement d'huile à chaque fin de saison des sucres est favorable à la durée de vie de la pompe. Durant la saison, la vapeur d'eau s'accumule dans la pompe et se mélange à l'huile. La vidanger en fin de saison retire cette humidité avant qu'elle n'use les pièces internes.",
       points_title: "En résumé",
       points: [
-        "SPS 200 et SPS 300 (3 HP et moins) : huile R&O ISO 68",
+        "SPS 100, SPS 200 et SPS 300 (3 HP et moins) : huile R&O ISO 68",
         "SPS 500, SPS 750 et SPS 1000, avec radiateur : huile R&O ISO 32",
         "Environnement au-dessus de 25 °C : huile R&O ISO 100",
         "Saison des sucres, en général de −3 °C à +10 °C : huile plus fluide (ISO 68 ou ISO 32 selon le modèle) pour un démarrage plus facile",
@@ -565,7 +565,7 @@ export const translations = {
       garantie_title: "Warranty — SPS Vacuum Pump",
       garantie_description: "SPS Vacuum Pump warranty by product: vane pumps (1 year + extension), screw pumps and can sealers (2 years). Terms and exclusions.",
       pieces_title: "Parts — SPS Vacuum Pump",
-      pieces_description: "Replacement parts for SPS vacuum pumps: available on order for every SPS 200 to 1000 model. Lead times confirmed before purchase — typically several weeks depending on the part.",
+      pieces_description: "Replacement parts for SPS vacuum pumps: available on order for every SPS 100 to 1000 model. Lead times confirmed before purchase — typically several weeks depending on the part.",
       vfd_title: "VFD (Drive) — SPS Vacuum Pump",
       vfd_description: "Folinn VFD converter for SPS vacuum pumps: single-phase soft start, multiple kW ratings by model. Included with every SPS pump.",
       voltage_title: "Voltage — SPS Vacuum Pump",
@@ -943,7 +943,7 @@ export const translations = {
       models_title: "Models covered",
       models_intro:
         "We can order parts for the entire SPS Vacuum Pump lineup. If you own one of these pumps, we can help:",
-      models: ["SPS 200 — 2 HP", "SPS 300 — 3 HP", "SPS 500 — 5 HP", "SPS 750 — 7.5 HP", "SPS 1000 — 10 HP"],
+      models: ["SPS 100 — 1 HP", "SPS 200 — 2 HP", "SPS 300 — 3 HP", "SPS 500 — 5 HP", "SPS 750 — 7.5 HP", "SPS 1000 — 10 HP"],
       parts_title: "Examples of parts available on order",
       parts_list: [
         "Air filters and oil filters",
@@ -1006,7 +1006,7 @@ export const translations = {
         {
           icon: "68",
           title: "3 HP and under — R&O ISO 68",
-          text: "The SPS 200 (2 HP) and SPS 300 (3 HP) take R&O ISO 68 oil.",
+          text: "The SPS 100 (1 HP), SPS 200 (2 HP) and SPS 300 (3 HP) take R&O ISO 68 oil.",
         },
         {
           icon: "32",
@@ -1030,7 +1030,7 @@ export const translations = {
         "An oil change at the end of every maple season is good for the life of the pump. During the season, water vapor builds up inside the pump and mixes with the oil. Draining it at the end of the season removes that moisture before it wears the internal parts.",
       points_title: "In short",
       points: [
-        "SPS 200 and SPS 300 (3 HP and under): R&O ISO 68 oil",
+        "SPS 100, SPS 200 and SPS 300 (3 HP and under): R&O ISO 68 oil",
         "SPS 500, SPS 750 and SPS 1000, with radiator: R&O ISO 32 oil",
         "Room above 25 °C: R&O ISO 100 oil",
         "Maple season, generally from −3 °C to +10 °C: thinner oil (ISO 68 or ISO 32 by model) for an easier start",
