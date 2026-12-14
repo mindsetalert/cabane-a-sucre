@@ -11,6 +11,7 @@ import Link from "next/link";
 import { useLanguage } from "../lib/LanguageContext";
 import { getProducts } from "../lib/products";
 import ProductModal from "../components/ProductModal";
+import { ProductNotice } from "../components/ProductNotice";
 import homeStyles from "../styles/Home.module.css";
 import styles from "../styles/Equipement.module.css";
 
@@ -82,14 +83,19 @@ export default function Produits() {
                   style={{ objectFit: "contain" }}
                 />
               </div>
+              {product.warrantyLine && (
+                <p className={styles.warrantyUnderPhoto}>{product.warrantyLine}</p>
+              )}
               <div className={styles.cardBody}>
                 <span className={styles.cardCategory}>{product.category}</span>
                 <h3 className={styles.cardName}>{product.name}</h3>
                 <p className={styles.cardShort}>{product.short}</p>
                 {product.notice && (
-                  <p className={product.noticeAlert ? styles.cardNoticeAlert : styles.cardNotice}>
-                    {product.notice}
-                  </p>
+                  <ProductNotice
+                    notice={product.notice}
+                    highlightDrive={product.id === "pompe-vacuum"}
+                    className={product.noticeAlert ? styles.cardNoticeAlert : styles.cardNotice}
+                  />
                 )}
                 {product.voltageInfo && (
                   <p className={styles.cardVoltage}>

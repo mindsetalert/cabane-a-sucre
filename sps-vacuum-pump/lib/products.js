@@ -15,8 +15,9 @@ export const PRODUCTS_FR = [
     stock: null,
     stockOut: false,
     stockDate: null,
+    warrantyLine: "Garantie de 1 an incluse",
     notice:
-      "Plug and play : le VFD (drive) est déjà branché au moteur et l'interrupteur de départ est déjà installé. Il reste seulement à brancher au breaker.",
+      "Plug and play : le VFD (drive) est déjà branché au moteur et l'interrupteur de départ est déjà installé. Il reste seulement à brancher au disjoncteur.",
     description: `Ces pompes à vide à l'huile à palettes rotatives professionnelles sont spécialement conçues pour les érablières exigeant un maximum de rendement et de fiabilité. La technologie à palettes rotatives lubrifiées à l'huile garantit un vide absolu profond et stable, même lors des longues journées de production en saison des sucres.\n\nChaque unité est livrée complète avec un convertisseur de fréquence (VFD) permettant un démarrage progressif (slow start) en monophasé. Le démarrage progressif réduit considérablement le stress sur le moteur électrique, prolongeant sa durée de vie et évitant les pics de courant.\n\nChaque pompe est équipée d'un refroidisseur d'huile intégré pour maintenir un vide absolu optimal tout au long de la saison.\n\nCaractéristiques :\n• Type : pompe à vide à l'huile à palettes rotatives\n• Convertisseur VFD inclus (monophasé, démarrage progressif)\n• Refroidisseur d'huile intégré\n• Vide absolu maximal garanti\n• Idéale pour les érablières de toutes tailles\n• Durable, fiable et facile d'entretien`,
     images: [
       { src: "/images/equipement/sps750.png", alt: "Pompe à vide SPS 750 — 7.5 HP avec convertisseur VFD" },
@@ -326,6 +327,7 @@ const PRODUCTS_EN = [
     stock: null,
     stockOut: false,
     stockDate: null,
+    warrantyLine: "1-year warranty included",
     notice:
       "Plug and play: the VFD (drive) is already wired to the motor and the start switch is already installed. You only need to connect it to the breaker.",
     description: `These professional rotary vane oil vacuum pumps are specifically designed for sugar shacks requiring maximum performance and reliability. The oil-lubricated rotary vane technology delivers deep, stable absolute vacuum even during long production days throughout the maple season.\n\nEach unit comes complete with a Variable Frequency Drive (VFD) converter enabling single-phase slow start operation. The slow start significantly reduces stress on the electric motor, extending its lifespan and preventing current spikes at startup.\n\nEach pump is equipped with an integrated oil cooler to maintain optimal absolute vacuum levels throughout the entire maple season.\n\nFeatures:\n• Type: rotary vane oil vacuum pump\n• VFD converter included (single-phase, soft start)\n• Integrated oil cooler\n• Maximum absolute vacuum guaranteed\n• Ideal for sugar shacks of all sizes\n• Durable, reliable and easy to maintain`,

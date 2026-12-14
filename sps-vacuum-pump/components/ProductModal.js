@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "../lib/LanguageContext";
 import styles from "../styles/Equipement.module.css";
+import { ProductNotice } from "./ProductNotice";
 
 function priceChunks(label) {
   return label.split(" — ").flatMap((part, index) => {
@@ -44,6 +45,9 @@ export default function ProductModal({ product, onClose }) {
               ))}
             </div>
             <p className={styles.imgCaption}>{product.images[activeImg].alt}</p>
+            {product.warrantyLine && (
+              <p className={styles.warrantyUnderPhoto}>{product.warrantyLine}</p>
+            )}
           </div>
 
           <div className={styles.productInfo}>
@@ -156,9 +160,11 @@ export default function ProductModal({ product, onClose }) {
               )}
             </div>
             {product.notice && (
-              <p className={product.noticeAlert ? styles.productNoticeAlert : styles.productNotice}>
-                {product.notice}
-              </p>
+              <ProductNotice
+                notice={product.notice}
+                highlightDrive={product.id === "pompe-vacuum"}
+                className={product.noticeAlert ? styles.productNoticeAlert : styles.productNotice}
+              />
             )}
             {product.voltageInfo && (
               <p className={styles.voltageNote}>
