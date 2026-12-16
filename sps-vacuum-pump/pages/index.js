@@ -229,7 +229,10 @@ export default function Accueil() {
                     <p className={homeStyles.groupIntro}>{h.january_intro}</p>
                     <ul className={homeStyles.stockList}>
                       {h.january_vacuum.map((item) => (
-                        <li key={`jan-v-${item.model}`} className={homeStyles.stockItem}>
+                        <li
+                          key={`jan-v-${item.model}`}
+                          className={item.soldOut ? homeStyles.stockItemSoldOut : homeStyles.stockItem}
+                        >
                           <span className={homeStyles.stockQty}>{item.qty}</span>
                           <span className={homeStyles.stockModel}>{item.model}</span>
                         </li>
