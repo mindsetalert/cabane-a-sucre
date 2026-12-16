@@ -237,7 +237,10 @@ export default function Accueil() {
                           className={item.soldOut ? homeStyles.stockItemSoldOut : homeStyles.stockItem}
                         >
                           <span className={homeStyles.stockQty}>{item.qty}</span>
-                          <span className={homeStyles.stockModel}>{item.model}</span>
+                          <span className={homeStyles.stockModel}>
+                            {item.model}
+                            {item.soldOut && h.sold_label ? ` — ${h.sold_label}` : ""}
+                          </span>
                         </li>
                       ))}
                     </ul>
