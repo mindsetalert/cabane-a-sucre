@@ -3,7 +3,6 @@ import { webPageSchema } from "../lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "../lib/LanguageContext";
-import { ProductNotice } from "../components/ProductNotice";
 import homeStyles from "../styles/Home.module.css";
 
 export default function Accueil() {
@@ -121,7 +120,6 @@ export default function Accueil() {
               </p>
               <p className={homeStyles.d25Text}>
                 <span className={homeStyles.priceNowrap}>{h.canneuse_price}</span>
-                . {h.canneuse_stock}
               </p>
               <Link href="/produits#canneuse-automatique" className={homeStyles.infoCta}>
                 {h.canneuse_cta}
@@ -158,166 +156,6 @@ export default function Accueil() {
                 height={900}
                 className={homeStyles.d25Img}
               />
-            </div>
-          </div>
-        </section>
-
-        <section className={homeStyles.infoSection} aria-label={h.stock_title}>
-          <div className={homeStyles.infoWrap}>
-            <div className={homeStyles.stockHeader}>
-              <p className={homeStyles.infoEyebrow}>{h.stock_title}</p>
-              <h2 className={homeStyles.infoTitle}>{h.stock_intro}</h2>
-              {h.stock_items.length > 0 && (
-                <ul className={homeStyles.stockList}>
-                  {h.stock_items.map((item) => (
-                    <li key={`stock-${item.model}`} className={homeStyles.stockItem}>
-                      <span className={homeStyles.stockQty}>{item.qty}</span>
-                      <span className={homeStyles.stockModel}>{item.model}</span>
-                    </li>
-                  ))}
-                </ul>
-              )}
-              <p className={homeStyles.infoNote}>{h.stock_note}</p>
-            </div>
-
-            <div className={homeStyles.typeBand}>
-              <h3 className={homeStyles.typeTitle}>{h.group_vacuum}</h3>
-              <div className={homeStyles.typeGrid}>
-                <div className={homeStyles.typeCol}>
-                  <p className={homeStyles.reservedEyebrow}>{h.reserved_title}</p>
-                  <ul className={homeStyles.stockList}>
-                    {h.reserved_vacuum.map((item) => (
-                      <li key={`res-v-${item.model}`} className={homeStyles.reservedItem}>
-                        <span className={homeStyles.reservedQty}>{item.qty}</span>
-                        <span className={homeStyles.stockModel}>{item.model}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className={homeStyles.typeCol}>
-                  <p className={homeStyles.colEyebrow}>{h.incoming_vacuum_title}</p>
-                  <p className={homeStyles.groupIntro}>{h.incoming_vacuum_intro}</p>
-                  <ul className={homeStyles.stockList}>
-                    {h.incoming_vacuum
-                      .filter((item) => !item.soldOut)
-                      .map((item) => (
-                        <li key={`in-v-${item.model}`} className={homeStyles.stockItem}>
-                          <span className={homeStyles.stockQty}>{item.qty}</span>
-                          <span className={homeStyles.stockModel}>{item.model}</span>
-                        </li>
-                      ))}
-                  </ul>
-                  <ProductNotice notice={h.included_note_vacuum} className={homeStyles.includedNote} />
-                </div>
-              </div>
-
-              <div className={homeStyles.januaryOrder}>
-                <div className={homeStyles.typeGrid}>
-                  <div className={homeStyles.typeCol}>
-                    <p className={homeStyles.reservedEyebrow}>{h.reserved_title}</p>
-                    <ul className={homeStyles.stockList}>
-                      {h.reserved_january_vacuum.map((item) => (
-                        <li key={`res-jan-${item.model}`} className={homeStyles.reservedItem}>
-                          <span className={homeStyles.reservedQty}>{item.qty}</span>
-                          <span className={homeStyles.stockModel}>{item.model}</span>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                  <div className={homeStyles.typeCol}>
-                    <p className={homeStyles.colEyebrow}>{h.january_title}</p>
-                    <p className={homeStyles.groupIntro}>{h.january_intro}</p>
-                    <ul className={homeStyles.stockList}>
-                      {h.january_vacuum
-                        .filter((item) => !item.soldOut)
-                        .map((item) => (
-                          <li key={`jan-v-${item.model}`} className={homeStyles.stockItem}>
-                            <span className={homeStyles.stockQty}>{item.qty}</span>
-                            <span className={homeStyles.stockModel}>{item.model}</span>
-                          </li>
-                        ))}
-                    </ul>
-                    <p className={homeStyles.januaryNote}>{h.january_note}</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <div className={homeStyles.typeBand}>
-              <h3 className={homeStyles.typeTitle}>{h.group_canneuse}</h3>
-              <div className={homeStyles.typeGrid}>
-                <div className={homeStyles.typeCol}>
-                  <p className={homeStyles.reservedEyebrow}>{h.reserved_title}</p>
-                  <ul className={homeStyles.stockList}>
-                    {h.reserved_canneuse.map((item) => (
-                      <li key={`res-c-${item.model}`} className={homeStyles.reservedItem}>
-                        <span className={homeStyles.reservedQty}>{item.qty}</span>
-                        <span className={homeStyles.stockModel}>{item.model}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className={homeStyles.typeCol}>
-                  <p className={homeStyles.colEyebrow}>{h.incoming_title}</p>
-                  <p className={homeStyles.groupIntro}>{h.incoming_canneuse_intro}</p>
-                  <ul className={homeStyles.stockList}>
-                    {h.incoming_canneuse.map((item) => (
-                      <li key={`in-c-${item.model}`} className={homeStyles.stockItem}>
-                        <span className={homeStyles.stockQty}>{item.qty}</span>
-                        <span className={homeStyles.stockModel}>{item.model}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <p className={homeStyles.includedNote}>{h.included_note_canneuse}</p>
-                </div>
-              </div>
-            </div>
-
-            <div className={homeStyles.typeBand}>
-              <h3 className={homeStyles.typeTitle}>{h.group_diaphragm}</h3>
-              <div className={homeStyles.typeGrid}>
-                <div className={homeStyles.typeCol}>
-                  <p className={homeStyles.reservedEyebrow}>{h.reserved_title}</p>
-                  <ul className={homeStyles.stockList}>
-                    {h.reserved_diaphragm.map((item) => (
-                      <li key={`res-d-${item.model}`} className={homeStyles.reservedItem}>
-                        <span className={homeStyles.reservedQty}>{item.qty}</span>
-                        <span className={homeStyles.stockModel}>{item.model}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className={homeStyles.typeCol}>
-                  <p className={homeStyles.colEyebrow}>{h.incoming_title}</p>
-                  <p className={homeStyles.groupIntro}>{h.incoming_diaphragm_intro}</p>
-                  <ul className={homeStyles.stockList}>
-                    {h.incoming_diaphragm.map((item) => (
-                      <li key={`in-d-${item.model}`} className={homeStyles.stockItem}>
-                        <span className={homeStyles.stockQty}>{item.qty}</span>
-                        <span className={homeStyles.stockModel}>{item.model}</span>
-                      </li>
-                    ))}
-                  </ul>
-                  <p className={homeStyles.includedNote}>{h.included_note_diaphragm}</p>
-                </div>
-              </div>
-            </div>
-
-            <div className={homeStyles.reservationBlock}>
-              <p className={homeStyles.infoEyebrow}>{h.reservation_title}</p>
-              <h2 className={homeStyles.infoTitle}>{h.reservation_intro}</h2>
-              <p className={homeStyles.depositBadge}>{h.reservation_deposit}</p>
-              <ol className={homeStyles.reservationSteps}>
-                {h.reservation_steps.map((step, i) => (
-                  <li key={i} className={homeStyles.reservationStep}>
-                    <span className={homeStyles.stepNum}>{i + 1}</span>
-                    <span>{step}</span>
-                  </li>
-                ))}
-              </ol>
-              <Link href="/contact" className={homeStyles.infoCta}>
-                {h.reservation_cta}
-              </Link>
             </div>
           </div>
         </section>

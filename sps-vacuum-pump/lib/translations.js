@@ -146,7 +146,7 @@ export const translations = {
       trap_cta: "Voir le produit →",
       d25_title: "SPS-D25",
       d25_text:
-        "Pompe à diaphragme pour presses à sirop. FRL inclus. 3 en commande · 1 déjà réservée.",
+        "Pompe à diaphragme pour presses à sirop. FRL inclus.",
       d25_cta: "Voir le produit →",
       canneuse_title: "Canneuse automatique",
       canneuse_price: "1\u00A0499.99$ + taxes",
@@ -688,7 +688,7 @@ export const translations = {
       trap_cta: "View product →",
       d25_title: "SPS-D25",
       d25_text:
-        "Diaphragm pump for syrup presses. FRL included. 3 on order · 1 already reserved.",
+        "Diaphragm pump for syrup presses. FRL included.",
       d25_cta: "View product →",
       canneuse_title: "Automatic can sealer",
       canneuse_price: "$1,499.99 + taxes",
