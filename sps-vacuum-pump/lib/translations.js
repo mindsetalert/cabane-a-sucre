@@ -386,11 +386,6 @@ export const translations = {
           title: "Pièces sur commande",
           text: "On passe la commande pour vous auprès de notre fournisseur. Comptez généralement plusieurs semaines de délai — parfois plus selon la pièce ou la période. On vous le dit clairement avant de commander, sans vous promettre une réparation rapide qu'on ne peut pas garantir.",
         },
-        {
-          icon: "🍁",
-          title: "Réparation & rebuild",
-          text: "Pour un service de réparation, de rebuild ou d'entretien majeur, veuillez nous contacter. On évalue votre pompe et on vous indique les options disponibles selon l'état de l'équipement.",
-        },
       ],
       models_title: "Modèles couverts",
       models_intro:
@@ -933,11 +928,6 @@ export const translations = {
           icon: "⚡",
           title: "Parts on order",
           text: "We place the order with our supplier for you. Expect several weeks of lead time in most cases — sometimes longer depending on the part or time of year. We'll tell you upfront before ordering, without promising a quick fix we can't guarantee.",
-        },
-        {
-          icon: "🍁",
-          title: "Repair & rebuild",
-          text: "For repair, rebuild or major maintenance service, please contact us. We'll assess your pump and let you know what options are available based on its condition.",
         },
       ],
       models_title: "Models covered",
