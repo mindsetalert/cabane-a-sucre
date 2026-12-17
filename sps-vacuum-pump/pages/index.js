@@ -198,18 +198,14 @@ export default function Accueil() {
                   <p className={homeStyles.colEyebrow}>{h.incoming_vacuum_title}</p>
                   <p className={homeStyles.groupIntro}>{h.incoming_vacuum_intro}</p>
                   <ul className={homeStyles.stockList}>
-                    {h.incoming_vacuum.map((item, i) => (
-                      <li
-                        key={`in-v-${i}`}
-                        className={item.soldOut ? homeStyles.stockItemSoldOut : homeStyles.stockItem}
-                      >
-                        <span className={homeStyles.stockQty}>{item.qty}</span>
-                        <span className={homeStyles.stockModel}>
-                          {item.model}
-                          {item.soldOut && h.sold_label ? ` — ${h.sold_label}` : ""}
-                        </span>
-                      </li>
-                    ))}
+                    {h.incoming_vacuum
+                      .filter((item) => !item.soldOut)
+                      .map((item) => (
+                        <li key={`in-v-${item.model}`} className={homeStyles.stockItem}>
+                          <span className={homeStyles.stockQty}>{item.qty}</span>
+                          <span className={homeStyles.stockModel}>{item.model}</span>
+                        </li>
+                      ))}
                   </ul>
                   <ProductNotice notice={h.included_note_vacuum} className={homeStyles.includedNote} />
                 </div>
@@ -232,18 +228,14 @@ export default function Accueil() {
                     <p className={homeStyles.colEyebrow}>{h.january_title}</p>
                     <p className={homeStyles.groupIntro}>{h.january_intro}</p>
                     <ul className={homeStyles.stockList}>
-                      {h.january_vacuum.map((item) => (
-                        <li
-                          key={`jan-v-${item.model}`}
-                          className={item.soldOut ? homeStyles.stockItemSoldOut : homeStyles.stockItem}
-                        >
-                          <span className={homeStyles.stockQty}>{item.qty}</span>
-                          <span className={homeStyles.stockModel}>
-                            {item.model}
-                            {item.soldOut && h.sold_label ? ` — ${h.sold_label}` : ""}
-                          </span>
-                        </li>
-                      ))}
+                      {h.january_vacuum
+                        .filter((item) => !item.soldOut)
+                        .map((item) => (
+                          <li key={`jan-v-${item.model}`} className={homeStyles.stockItem}>
+                            <span className={homeStyles.stockQty}>{item.qty}</span>
+                            <span className={homeStyles.stockModel}>{item.model}</span>
+                          </li>
+                        ))}
                     </ul>
                     <p className={homeStyles.januaryNote}>{h.january_note}</p>
                   </div>
