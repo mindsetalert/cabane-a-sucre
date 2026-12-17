@@ -93,7 +93,6 @@ export default function Produits() {
                 {product.notice && (
                   <ProductNotice
                     notice={product.notice}
-                    highlightDrive={product.id === "pompe-vacuum"}
                     className={product.noticeAlert ? styles.cardNoticeAlert : styles.cardNotice}
                   />
                 )}

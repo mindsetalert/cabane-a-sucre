@@ -47,6 +47,7 @@ export const PRODUCTS_FR = [
     stock: null,
     stockOut: false,
     stockDate: null,
+    warrantyLine: "Garantie de 2 ans incluse",
     notice:
       "Jusqu’à ~50 % d’économie d’énergie, démarrage progressif et vide stable — refroidissement à air, sans eau.",
     description: `La SPS-SV est une pompe à vide à vis lubrifiée à l'huile (à injection d'huile), avec variateur de vitesse à aimant permanent. Elle est conçue pour un service de vide industriel en continu, y compris en érablière et pour les procédés qui demandent un vide profond et un gros débit.
@@ -138,6 +139,7 @@ Applications : presses à sirop d'érable, transfert de sirop et liquides compat
     price: "1 499.99$ + taxes",
     stock: null,
     stockDate: null,
+    warrantyLine: "Garantie de 2 ans incluse",
     notice: null,
     description: `Canneuse automatique conçue pour les cannes de sirop d'érable standards.
 
@@ -359,6 +361,7 @@ const PRODUCTS_EN = [
     stock: null,
     stockOut: false,
     stockDate: null,
+    warrantyLine: "2-year warranty included",
     notice:
       "Up to ~50% energy savings, soft start and stable vacuum — air-cooled, no water.",
     description: `SPS-SV is an oil-lubricated (oil-injected) screw vacuum pump with permanent-magnet variable-speed drive. It is designed for continuous industrial vacuum duty, including sugar-shack and process applications that need deep vacuum and high flow.
@@ -450,6 +453,7 @@ Applications: maple syrup presses, syrup transfer and compatible liquids.`,
     price: "$1,499.99 + taxes",
     stock: null,
     stockDate: null,
+    warrantyLine: "2-year warranty included",
     notice: null,
     description: `Automatic can sealer designed for standard maple syrup cans.
 

@@ -3,6 +3,7 @@ import { webPageSchema } from "../lib/seo";
 import Image from "next/image";
 import Link from "next/link";
 import { useLanguage } from "../lib/LanguageContext";
+import { ProductNotice } from "../components/ProductNotice";
 import homeStyles from "../styles/Home.module.css";
 
 export default function Accueil() {
@@ -210,7 +211,7 @@ export default function Accueil() {
                       </li>
                     ))}
                   </ul>
-                  <p className={homeStyles.includedNote}>{h.included_note_vacuum}</p>
+                  <ProductNotice notice={h.included_note_vacuum} className={homeStyles.includedNote} />
                 </div>
               </div>
 

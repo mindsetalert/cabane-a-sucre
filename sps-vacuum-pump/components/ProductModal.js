@@ -162,7 +162,6 @@ export default function ProductModal({ product, onClose }) {
             {product.notice && (
               <ProductNotice
                 notice={product.notice}
-                highlightDrive={product.id === "pompe-vacuum"}
                 className={product.noticeAlert ? styles.productNoticeAlert : styles.productNotice}
               />
             )}
