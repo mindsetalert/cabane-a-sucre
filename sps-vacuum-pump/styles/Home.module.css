@@ -130,6 +130,26 @@
   white-space: nowrap;
 }
 
+.saleHome {
+  display: inline-block;
+  width: fit-content;
+  margin: 0 0 0.65rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  background: #fbbf24;
+  color: #111827;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.priceWasHome {
+  margin-right: 0.55rem;
+  color: var(--text-muted);
+  text-decoration: line-through;
+}
+
 .d25ImgWrap {
   min-width: 0;
   border-radius: var(--radius-lg);

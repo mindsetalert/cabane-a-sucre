@@ -134,13 +134,15 @@ Applications : presses à sirop d'érable, transfert de sirop et liquides compat
     short:
       "Canneuse automatique en acier inoxydable pour cannes de sirop d'érable standards. Environ 18 cannes/min.",
     prices: [
-      { label: "Canneuse automatique SPS", amount: "1 499.99$" },
+      { label: "Canneuse automatique SPS", amount: "1 249.99$", was: "1 499.99$" },
     ],
-    price: "1 499.99$ + taxes",
+    price: "1 249.99$ + taxes",
+    priceWas: "1 499.99$",
+    sale: true,
     stock: null,
     stockDate: null,
     warrantyLine: "Garantie de 2 ans incluse",
-    notice: null,
+    notice: "Vente spéciale avant les sucres : 1 249,99 $ + taxes au lieu de 1 499,99 $.",
     description: `Canneuse automatique conçue pour les cannes de sirop d'érable standards.
 
 Construit entièrement en acier inoxydable — durable, hygiénique et simple à utiliser. Idéale pour accélérer l'emballage en cabane.
@@ -448,13 +450,15 @@ Applications: maple syrup presses, syrup transfer and compatible liquids.`,
     short:
       "Automatic stainless-steel can sealer for standard maple syrup cans. About 18 cans/min.",
     prices: [
-      { label: "SPS automatic can sealer", amount: "$1,499.99" },
+      { label: "SPS automatic can sealer", amount: "$1,249.99", was: "$1,499.99" },
     ],
-    price: "$1,499.99 + taxes",
+    price: "$1,249.99 + taxes",
+    priceWas: "$1,499.99",
+    sale: true,
     stock: null,
     stockDate: null,
     warrantyLine: "2-year warranty included",
-    notice: null,
+    notice: "Special sale before maple season: $1,249.99 + taxes instead of $1,499.99.",
     description: `Automatic can sealer designed for standard maple syrup cans.
 
 Built entirely from stainless steel — durable, hygienic and easy to use. Ideal for speeding up packaging in the sugar shack.
