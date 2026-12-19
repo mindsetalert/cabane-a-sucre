@@ -128,6 +128,7 @@
 
 .priceNowrap {
   white-space: nowrap;
+  color: var(--success);
 }
 
 .saleHome {
@@ -146,8 +147,9 @@
 
 .priceWasHome {
   margin-right: 0.55rem;
-  color: var(--text-muted);
+  color: #ef4444;
   text-decoration: line-through;
+  text-decoration-color: #ef4444;
 }
 
 .d25ImgWrap {

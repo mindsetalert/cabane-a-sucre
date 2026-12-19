@@ -349,7 +349,7 @@
 .carouselCardPrice {
   font-size: 0.9rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--success);
   margin-top: 0.3rem;
 }
 

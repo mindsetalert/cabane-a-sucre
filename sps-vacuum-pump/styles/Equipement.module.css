@@ -175,7 +175,7 @@
 .cardPrice {
   font-size: 0.92rem;
   font-weight: 600;
-  color: var(--accent);
+  color: var(--success);
   line-height: 1.6;
   white-space: pre-line;
   display: flex;
@@ -198,10 +198,11 @@
 }
 
 .priceWas {
-  color: var(--text-muted);
+  color: #ef4444;
   font-size: 0.85em;
   font-weight: 500;
   text-decoration: line-through;
+  text-decoration-color: #ef4444;
 }
 
 .cardStock {
@@ -488,7 +489,7 @@
 .modalPrice {
   font-size: 1.4rem;
   font-weight: 700;
-  color: var(--accent);
+  color: var(--success);
   display: inline-flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -675,6 +676,7 @@
 .priceValue {
   font-variant-numeric: tabular-nums;
   font-family: 'Inter', monospace;
+  color: var(--success);
 }
 
 .priceTax {
