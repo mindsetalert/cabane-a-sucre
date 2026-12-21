@@ -7,7 +7,7 @@ export const BUSINESS = {
   name: SITE_NAME,
   legalName: "SPS Vacuum Pump — Le Spot à Sucre Érablière",
   phone: "+1-819-743-5003",
-  email: "erabliere.lespotasucre@gmail.com",
+  email: "info@spsvacuumpump.com",
   streetAddress: "621 Avenue de L'Ange-Gardien",
   addressLocality: "L'Ange-Gardien",
   addressRegion: "QC",

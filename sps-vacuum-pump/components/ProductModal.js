@@ -196,7 +196,7 @@ export default function ProductModal({ product, onClose }) {
                 <span className={styles.callIcon}>✉️</span>
                 <div>
                   <p className={styles.callLabel}>{e.email_us}</p>
-                  <a href="mailto:erabliere.lespotasucre@gmail.com" className={styles.callEmail}>erabliere.lespotasucre@gmail.com</a>
+                  <a href="mailto:info@spsvacuumpump.com" className={styles.callEmail}>info@spsvacuumpump.com</a>
                 </div>
               </div>
             </div>

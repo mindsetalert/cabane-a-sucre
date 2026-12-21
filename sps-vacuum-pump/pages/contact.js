@@ -112,7 +112,7 @@ export default function Contact() {
           <div className={styles.infoBlock}>
             <h3 className={styles.infoTitle}>📞</h3>
             <p>+1 (819) 743-5003</p>
-            <p>erabliere.lespotasucre@gmail.com</p>
+            <p>info@spsvacuumpump.com</p>
           </div>
         </div>
       </div>
