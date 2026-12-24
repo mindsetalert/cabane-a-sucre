@@ -118,7 +118,7 @@ export default function Accueil() {
               <p className={homeStyles.d25Title} id="canneuse-home-title">
                 {h.canneuse_title}
               </p>
-              <p className={homeStyles.noticeAlert}>{h.canneuse_stock}</p>
+              <p className={homeStyles.canneuseSold}>{h.canneuse_stock}</p>
               <p className={homeStyles.d25Text}>
                 <span className={homeStyles.priceNowrap}>{h.canneuse_price}</span>
               </p>
