@@ -118,9 +118,8 @@ export default function Accueil() {
               <p className={homeStyles.d25Title} id="canneuse-home-title">
                 {h.canneuse_title}
               </p>
-              <p className={homeStyles.saleHome}>{h.canneuse_sale}</p>
+              <p className={homeStyles.noticeAlert}>{h.canneuse_stock}</p>
               <p className={homeStyles.d25Text}>
-                <span className={homeStyles.priceWasHome}>{h.canneuse_was}</span>
                 <span className={homeStyles.priceNowrap}>{h.canneuse_price}</span>
               </p>
               <Link href="/produits#canneuse-automatique" className={homeStyles.infoCta}>
